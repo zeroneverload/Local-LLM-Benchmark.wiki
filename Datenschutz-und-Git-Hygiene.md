@@ -1,5 +1,7 @@
 # Datenschutz und Git-Hygiene
 
+[Deutsch](Datenschutz-und-Git-Hygiene) | [English](Privacy-and-Git-Hygiene)
+
 ## Ziel
 
 Lokale Nutzerdaten, Endpoints und Messergebnisse sollen **nicht** ins Repository gepusht werden.
@@ -54,3 +56,5 @@ Nur die gewollten Seed-Dateien sollten unter `data/` getrackt sein.
 - Nutze bevorzugt Token-Schutz.
 - Schließe die Freigabe nach Nutzung wieder.
 - Wir übernehmen keine Verantwortung für fehlerhafte Netzwerkfreigaben oder daraus entstehende Sicherheitslücken.
+
+Weitere Hilfe: [FAQ (DE)](FAQ-DE)

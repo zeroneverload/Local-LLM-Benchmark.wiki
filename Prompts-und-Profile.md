@@ -1,5 +1,7 @@
 # Prompts und Profile
 
+[Deutsch](Prompts-und-Profile) | [English](Prompts-and-Profiles)
+
 ## Überblick
 
 Die App unterscheidet zwischen:
@@ -51,3 +53,5 @@ So trennst du sauber zwischen stabilen Default-Benchmarks und deinem persönlich
 - Einheitliche Benennung verwenden
 - Für Benchmark-Reproduzierbarkeit Prompt-Text nicht ständig ändern
 - Für produktnahe Use Cases lieber eigene Profile nutzen statt Default-Profile umzubauen
+
+Weitere Hilfe: [FAQ (DE)](FAQ-DE)

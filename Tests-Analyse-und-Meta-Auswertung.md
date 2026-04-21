@@ -1,5 +1,7 @@
 # Tests, Analyse und Meta-Auswertung
 
+[Deutsch](Tests-Analyse-und-Meta-Auswertung) | [English](Tests-Analysis-and-Meta-Evaluation)
+
 ## Tests
 
 Im Tab **Tests** kannst du:
@@ -112,3 +114,5 @@ Public Endpunkte pro Meta-Job:
 Meta-Auswertung ist experimentell: Ergebnisqualität hängt stark vom gewählten Evaluator-Modell ab.
 
 Feedback zu Ergebnissen ist ausdrücklich willkommen, um Prompts und Bewertungslogik weiter zu verbessern.
+
+Weitere Hilfe: [FAQ (DE)](FAQ-DE)

@@ -1,5 +1,7 @@
 # Installation
 
+[Deutsch](Installation) | [English](Installation-EN)
+
 ## Voraussetzungen
 
 - Node.js 18+ (empfohlen 20+)
@@ -30,3 +32,5 @@ Beim ersten Start werden lokale Daten-Dateien unter `data/` automatisch angelegt
 
 Die App ist so vorbereitet, dass lokale Lauf-/Nutzerdaten nicht ins Git sollen.
 Siehe dazu: [Datenschutz und Git-Hygiene](Datenschutz-und-Git-Hygiene)
+
+Weitere Hilfe: [FAQ (DE)](FAQ-DE)

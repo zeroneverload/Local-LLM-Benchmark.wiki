@@ -1,5 +1,7 @@
 # Systeme konfigurieren
 
+[Deutsch](Systeme-konfigurieren) | [English](Systems-Configuration)
+
 ## Ziel
 
 Im Tab **Systems** richtest du bis zu 4 Benchmark-Slots ein.
@@ -39,3 +41,5 @@ Im Tab **Systems** richtest du bis zu 4 Benchmark-Slots ein.
 - Für faire Vergleiche möglichst gleiche Prompt-Sets und ähnliche Token-Limits verwenden.
 - Bei instabiler erster Messung kann Warmup (Settings) helfen.
 - Prüfe nach Modellwechsel immer einmal mit `Check Models`, bevor du Batchläufe startest.
+
+Weitere Hilfe: [FAQ (DE)](FAQ-DE)
