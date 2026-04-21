@@ -28,6 +28,13 @@ Local LLM Benchmark ist ein lokales Benchmark-Tool, um mehrere LLM-Systeme repro
 - **Meta evaluation**: Auswertung kompletter Run-Datensätze
 - **Settings**: Sprache, Security, globale Optionen
 
+## Wichtige Empfehlungen
+
+- **Default-Prompts nicht als Arbeitsbereich verwenden**: Bitte `data/Default_promt.json` nicht als persönliche Testsammlung umbauen. Empfohlen ist, eigene Profile + Prompts in der UI anzulegen.
+- **Default-Prompts sind App-Testdaten**: Die mitgelieferten Defaults sind für interne Vergleichbarkeit und Demonstration gedacht und werden von uns weiter optimiert.
+- **Messung vs. Zusatzinfos**: CPU/GPU/RAM/Notizen in den Systemen sind optionale Metadaten, sie beeinflussen keine Messwerte.
+- **Cloud-Meta mit Vorsicht**: Portfreigabe nur bewusst einsetzen, Token-Schutz bevorzugen und Sicherheitsverantwortung für die eigene Infrastruktur beachten.
+
 ## Hinweis
 
 Diese Wiki ist praxisorientiert gehalten. Für den Code selbst siehe `README.md` im Haupt-Repository.
